@@ -1,4 +1,3 @@
-    .env
     node_modules/
 
     # Created by https://www.toptal.com/developers/gitignore/api/react,node
@@ -80,11 +79,9 @@
     .yarn-integrity
 
     # dotenv environment variable files
-    .env
     .env.development.local
     .env.test.local
     .env.production.local
-    .env.local
 
     # parcel-bundler cache (https://parceljs.org/)
     .cache
@@ -126,7 +123,6 @@
     .tern-port
 
     # Stores VSCode versions used for testing VSCode extensions
-    .vscode-test
 
     # yarn v2
     .yarn/cache
@@ -160,3 +156,8 @@
 
     # End of https://www.toptal.com/developers/gitignore/api/react,node
 node_modules
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
+config.bat
